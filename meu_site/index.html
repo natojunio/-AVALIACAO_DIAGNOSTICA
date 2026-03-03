@@ -1,0 +1,144 @@
+<!doctype html>
+<html lang="pt-br">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Nations club</title>
+    <link rel="stylesheet" href="css/estilo.css" />
+    <link rel="stylesheet"href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+  </head>
+  <body>
+    <div class="site-todo">
+      <nav class="menu-lateral">
+        <button title="Inicio" id="inicio">
+          <span class="fa-solid fa-house"></span>
+        </button>
+        <button title="Pesquisa" id="pesquisa">
+          <span class="fa-solid fa-magnifying-glass"></span>
+        </button>
+        <button title="Nova Postagem" id="postagem">
+          <span class="fa-solid fa-square-plus"></span>
+        </button>
+        <button title="Perfil" id="perfil">
+          <span class="fa-solid fa-user"></span>
+        </button>
+      </nav>
+
+      <main class="principal">
+        <header class="topo-usuario">
+          <div class="info-pessoais">
+            <img src="img/eu.png" class="foto-perfil" />
+            <div class="nomes-usuario">
+              <label class="nome-real">Seu Vagem Delas</label>
+              <label class="nome-arroba">@seuvagem</label>
+            </div>
+          </div>
+          <button class="botao-cinza">Editar Perfil</button>
+        </header>
+
+
+     <section class="caixa-postar">
+  <form>
+    <textarea id="campoTexto" placeholder="Fale o que você está pensando."></textarea>
+    <button
+      type="button"
+      class="botao-preto"
+      onclick="mandarPostagem()"
+    >
+      Postar
+    </button>
+  </form>
+</section>
+
+<style>
+  #campoTexto::placeholder {
+    color: gray;
+  }
+</style>
+
+        <section id="listaPostagens">
+          <div class="cartao-post">
+            <div class="topo-post">
+              <img src="img/big.png" class="foto-mini" />
+              <div class="dados-quem-postou">
+                <label class="nome-post">Bigode</label>
+                <label class="arroba-post">@bigodebigodao</label>
+              </div>
+            </div>
+            <div class="texto-post">
+              <label class="mensagem">
+                System.out.println("nunca masi quero usar java!!!")
+            </label>
+            </div>
+            <div class="rodape-post">
+              <div class="bloco-reacao">
+                <button class="botao-icone">
+                  <span class="fa-regular fa-heart"></span>
+                </button>
+                <label class="texto-reacao">0 curtidas</label>
+              </div>
+              <div class="bloco-reacao">
+                <button class="botao-icone">
+                  <span class="fa-regular fa-comment"></span>
+                </button>
+                <label class="texto-reacao">0 comentários</label>
+              </div>
+            </div>
+          </div>
+
+          <div class="cartao-post">
+            <div class="topo-post">
+              <img src="img/ind.png" class="foto-mini" />
+              <div class="dados-quem-postou">
+                <label class="nome-post">Alexandria matar</label>
+                <label class="arroba-post">farmaciainaina</label>
+              </div>
+            </div>
+            <div class="texto-post">
+              <label class="mensagem">Que dia bom para vender e fazer dinheiro! </label>
+            </div>
+            <div class="rodape-post">
+              <div class="bloco-reacao">
+                <button class="botao-icone">
+                  <span class="fa-regular fa-heart"></span>
+                </button>
+                <label class="texto-reacao">0 curtidas</label>
+              </div>
+              <div class="bloco-reacao">
+                <button class="botao-icone">
+                  <span class="fa-regular fa-comment"></span>
+                </button>
+                <label class="texto-reacao">0 comentários</label>
+              </div>
+            </div>
+          </div>
+        </section>
+      </main>
+    </div>
+  <script src="js/script.js"></script>
+
+<script>
+  const coracoes = document.querySelectorAll(".fa-heart");
+
+  coracoes.forEach(function (icone) {
+    icone.parentElement.addEventListener("click", function () {
+
+      const labelCurtidas = this.parentElement.querySelector(".texto-reacao");
+      let numero = parseInt(labelCurtidas.innerText);
+
+      if (icone.style.color === "red") {
+        icone.style.color = "black";
+        numero--;
+      } else {
+        icone.style.color = "red";
+        numero++; 
+      }
+
+      labelCurtidas.innerText = numero + " curtidas";
+    });
+  });
+</script>
+
+  </body>
+</html>

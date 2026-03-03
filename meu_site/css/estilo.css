@@ -1,0 +1,175 @@
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f0f2f5;
+}
+
+.site-todo {
+  display: flex;
+}
+
+/* Menu Lateral */
+.menu-lateral {
+  width: 70px;
+  background: white;
+  border-right: 1px solid #ddd;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding-top: 20px;
+  gap: 30px;
+  position: sticky;
+  top: 0;
+  height: 100vh;
+}
+
+
+.menu-lateral button {
+  background: none;
+  border: none;
+  font-size: 22px;
+  color: #666;
+  cursor: pointer;
+}
+
+#inicio :hover{
+    color: #000;
+}
+#pesquisa :hover{
+    color: #069feb;
+}
+#postagem :hover{
+    color: #e77707;
+}
+#perfil :hover{
+    color: #000;
+}
+
+/* Meio da página */
+.principal {
+  flex: 1;
+  max-width: 550px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+/* Blocos brancos (Cards) */
+.topo-usuario,
+.caixa-postar,
+.cartao-post {
+  background: white;
+  border-radius: 10px;
+  padding: 15px;
+  margin-bottom: 15px;
+  border: 1px solid #ddd;
+}
+
+#campoTexto{
+    width: 31rem;
+}
+
+.topo-usuario {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.info-pessoais {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+}
+.foto-perfil {
+  width: 55px;
+  height: 55px;
+  border-radius: 50%;
+}
+
+.nomes-usuario {
+  display: flex;
+  flex-direction: column;
+}
+.nome-real {
+  font-weight: bold;
+}
+.nome-arroba {
+  color: #888;
+  font-size: 13px;
+}
+
+/* Botões simples */
+.botao-cinza,
+.botao-preto {
+  background: #000;
+  color: #fff;
+  border: none;
+  padding: 7px 15px;
+  border-radius: 5px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+/* Área de texto */
+textarea {
+  width: 100%;
+  height: 70px;
+  border: 1px solid #ddd;
+  border-radius: 5px;
+  padding: 10px;
+  margin-bottom: 10px;
+  background: #f9f9f9;
+}
+
+/* Detalhes da postagem */
+.topo-post {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  margin-bottom: 10px;
+}
+.foto-mini {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+}
+.dados-quem-postou {
+  display: flex;
+  flex-direction: column;
+}
+.nome-post {
+  font-weight: bold;
+  font-size: 14px;
+}
+.arroba-post {
+  color: #888;
+  font-size: 12px;
+}
+
+.texto-post {
+  margin-bottom: 15px;
+}
+.mensagem {
+  display: block;
+  font-size: 15px;
+}
+
+.rodape-post {
+  display: flex;
+  gap: 20px;
+  border-top: 1px solid #eee;
+  padding-top: 10px;
+}
+.bloco-reacao {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+.botao-icone {
+  background: none;
+  border: none;
+  cursor: pointer;
+  font-size: 16px;
+  color: #666;
+}
+.texto-reacao {
+  font-size: 12px;
+  color: #666;
+}
